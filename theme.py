@@ -1,0 +1,13 @@
+"""Shared colors for the compact, classic desktop interface."""
+
+BG = "#F5F5F0"
+PANEL = "#FFFFFF"
+INPUT = "#FFFFFF"
+TEXT = "#24332C"
+MUTED = "#738077"
+ACCENT = "#2D6653"
+BORDER = "#DEE5DC"
+USER_BG = "#EAF2EB"
+SELECTION = "#D1E3D5"
+CODE_BG = "#F0F3ED"
+CODE_HEADER = "#E5EBE2"
